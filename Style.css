@@ -1,0 +1,88 @@
+
+ @font-face {
+    font-family: 'Eloquia';
+    src: url(Typekiln\ -\ EloquiaDisplay-ExtraBold.ttf);
+ }
+
+ .head span{
+    position: absolute;
+    color: white;
+    font-family:'eloquia';
+    font-size: 35px;
+    left: 43%;
+    top: 16%;
+    max-height: 28%;
+ }
+ 
+ .back1{
+    height: 809px;
+    width: 28%;
+    background-color: rgb(40, 15, 229);
+    margin-left: 500px;
+    border-radius: 60px 60px 60px 60px;
+    border: solid 12px;
+    border-color: black;
+}
+
+
+
+.back2 {
+    height: 527px;
+    width: 100%;
+    background-color: white;
+    border-radius: 20px 20px 50px 50px;
+    position: relative;
+    top: 35%;
+    max-height: 63%;
+}
+hr {
+    background-color: rgb(220, 220, 220);
+    position: relative;
+    height: 7px;
+    border: none;
+    bottom: 28%;
+    box-sizing: border-box;
+    
+}
+.back3 {
+    height: 200px;
+    width: 70%;
+    background-color: rgb(0, 174, 237);
+    position: relative;
+    margin-left: 65px;
+    border-radius: 20px 20px 20px 20px;
+    bottom: 45%;
+}
+.back4 {
+    height: 150px;
+    width: 30%;
+    border-radius: 20px 20px 20px 20px;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    margin-left: 150px;
+    bottom: 67%;
+}
+.span {
+    font-family:'eloquia';
+    display: flex;
+    top: 35%;
+    gap: 40px;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: absolute;
+    row-gap: 110px;
+    overflow: hidden;
+}
+.histo {
+    font-family:'eloquia';
+    display: grid;
+    font-size: 15px;
+    position: relative;
+    flex-wrap: wrap;
+    gap: 20px;
+    bottom: 140px;
+    grid-template-columns: repeat(autofill, minmax(100px, 1fr));
+    margin-left: 20px;
+    row-gap: 10px;
+}
